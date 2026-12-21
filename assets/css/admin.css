@@ -1,0 +1,192 @@
+.feedguard-wrap {
+	max-width: 1120px;
+	margin-top: 20px;
+}
+
+.feedguard-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 20px;
+}
+
+.feedguard-header h1 {
+	margin: 0 0 4px;
+	font-size: 24px;
+	font-weight: 600;
+}
+
+.feedguard-subtitle {
+	margin: 0;
+	color: #50575e;
+	font-size: 13px;
+}
+
+.feedguard-version {
+	background: #f0f0f1;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	color: #50575e;
+	font-size: 12px;
+	padding: 4px 10px;
+	white-space: nowrap;
+}
+
+.feedguard-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 16px;
+	margin-bottom: 20px;
+}
+
+.feedguard-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 16px 20px;
+}
+
+.feedguard-card-label {
+	display: block;
+	color: #50575e;
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+	margin-bottom: 6px;
+}
+
+.feedguard-card-value {
+	font-size: 26px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.feedguard-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 20px;
+	margin-bottom: 20px;
+}
+
+.feedguard-panel h2 {
+	margin-top: 0;
+	font-size: 16px;
+}
+
+.feedguard-upload-form {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-top: 12px;
+	flex-wrap: wrap;
+}
+
+.feedguard-warning-list {
+	margin: 6px 0 10px 18px;
+	list-style: disc;
+}
+
+.feedguard-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.feedguard-badge-spike {
+	background: #fcf0f1;
+	color: #b32d2e;
+	border: 1px solid #f0b8b8;
+}
+
+.feedguard-badge-added {
+	background: #edfaef;
+	color: #006505;
+	border: 1px solid #b8e6bf;
+}
+
+.feedguard-badge-removed {
+	background: #f0f0f1;
+	color: #50575e;
+	border: 1px solid #dcdcde;
+}
+
+.feedguard-badge-changed {
+	background: #f0f6fc;
+	color: #135e96;
+	border: 1px solid #c5d9ed;
+}
+
+.feedguard-panel-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 12px;
+	flex-wrap: wrap;
+}
+
+.feedguard-panel-header h2 {
+	margin: 0;
+}
+
+.feedguard-filter-bar {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 14px;
+	flex-wrap: wrap;
+}
+
+.feedguard-inline-label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.feedguard-card-alert {
+	border-color: #f0b8b8;
+	background: #fff9f9;
+}
+
+.feedguard-card-alert .feedguard-card-value {
+	color: #b32d2e;
+}
+
+.feedguard-table .feedguard-num {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.feedguard-delta-up {
+	color: #b32d2e;
+	font-weight: 600;
+	font-size: 12px;
+}
+
+.feedguard-delta-down {
+	color: #006505;
+	font-weight: 600;
+	font-size: 12px;
+}
+
+.feedguard-delta-neutral {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.feedguard-delete-link {
+	color: #b32d2e;
+	text-decoration: none;
+}
+
+.feedguard-delete-link:hover {
+	color: #8a2424;
+	text-decoration: underline;
+}
